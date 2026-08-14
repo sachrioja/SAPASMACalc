@@ -11,9 +11,9 @@ int main()
 {
     float a, b, c, d;
     
-    cout<<"Digite la cantidad de Alondra 51: "; cin>>a;
-    cout<<"Digite la cantidad de Alondra 18: "; cin>>b;
-    cout<<"Digite la cantidad de Cenzontle 21: "; cin>>c;
+    cout<<"Digite la cantidad de Domicilio 1: "; cin>>a;
+    cout<<"Digite la cantidad de Domicilio 2: "; cin>>b;
+    cout<<"Digite la cantidad de Domicilio 3: "; cin>>c;
     
     d=a+b+c;
     
